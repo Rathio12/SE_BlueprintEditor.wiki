@@ -1,0 +1,1 @@
+<sub>Generated from [docs/wiki](https://github.com/Rathio12/SE_BlueprintEditor/tree/main/docs/wiki) on every push - edit the files there, not here. Also on the [website](https://rathio12.github.io/SE_BlueprintEditor/wiki/Home.html) | [MIT OR GPL-3.0-or-later](https://github.com/Rathio12/SE_BlueprintEditor/blob/main/LICENSE)</sub>
